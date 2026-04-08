@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHALIT AFIA – Clinic Profit Intelligence Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout-shell">
+    <aside class="sidebar">
+      <h2>Medix Cloud Pro</h2>
+      <nav>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="drugs.html">Drugs</a>
+        <a href="patients.html">Patients</a>
+        <a href="billing.html">Billing</a>
+        <a href="payments.html">Payments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+      </nav>
+      <button id="logout-button" class="secondary-button">Logout</button>
+    </aside>
+    <main class="content-shell">
+      <header>
+        <h1>Clinic Dashboard</h1>
+        <p id="clinic-name"></p>
+      </header>
+      <section id="dashboard-area">
+        <div class="grid-cards">
+          <div class="card"><span>Total Revenue</span><strong id="total-revenue">Loading...</strong></div>
+          <div class="card"><span>Total Expenses</span><strong id="total-expenses">Loading...</strong></div>
+          <div class="card"><span>Drug Costs</span><strong id="total-drug-costs">Loading...</strong></div>
+          <div class="card"><span>Net Profit</span><strong id="net-profit">Loading...</strong></div>
+          <div class="card"><span>Pending Invoices</span><strong id="pending-invoices">Loading...</strong></div>
+          <div class="card"><span>Payment Success Rate</span><strong id="success-rate">Loading...</strong></div>
+        </div>
+        <div class="panel">
+          <h2>Alerts & Metrics</h2>
+          <div class="metric-list">
+            <p>Not Billed Patients: <strong id="not-billed"></strong></p>
+            <p>Undercharged Patients: <strong id="undercharged"></strong></p>
+          </div>
+          <div class="alert-block">
+            <h3>Stock Alerts</h3>
+            <ul id="alert-list"></ul>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Subscription Status</h2>
+          <p>Plan: <strong id="subscription-plan"></strong></p>
+          <p>Status: <strong id="subscription-status"></strong></p>
+          <p>Expires At: <strong id="subscription-expires"></strong></p>
+          <div id="subscription-prompt" class="upgrade-box"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

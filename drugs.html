@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHALIT AFIA – Drug Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout-shell">
+    <aside class="sidebar">
+      <h2>SHALIT AFIA</h2>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="drugs.html" class="active">Drugs</a>
+        <a href="patients.html">Patients</a>
+        <a href="billing.html">Billing</a>
+        <a href="payments.html">Payments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+      </nav>
+      <button id="logout-button" class="secondary-button">Logout</button>
+    </aside>
+    <main class="content-shell">
+      <header><h1>Drug Inventory</h1></header>
+      <section class="card">
+        <h2>Add New Drug</h2>
+        <form id="drug-form" class="grid-form">
+          <label>Drug Name<input type="text" id="drug_name" required></label>
+          <label>Stock In<input type="number" id="stock_in" min="0" required></label>
+          <label>Stock Out<input type="number" id="stock_out" min="0" required></label>
+          <label>Cost Price<input type="number" id="cost_price" step="0.01" required></label>
+          <label>Selling Price<input type="number" id="selling_price" step="0.01" required></label>
+          <button type="submit">Add Drug</button>
+        </form>
+      </section>
+      <section class="card">
+        <h2>Drug List</h2>
+        <div id="drugs-loading">Loading drugs...</div>
+        <table id="drugs-table" class="data-table hidden">
+          <thead><tr><th>Name</th><th>Stock In</th><th>Stock Out</th><th>Balance</th><th>Cost</th><th>Price</th><th>Alert</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHALIT AFIA – Billing Management</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout-shell">
+    <aside class="sidebar">
+      <h2>SHALIT AFIA</h2>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="drugs.html">Drugs</a>
+        <a href="patients.html">Patients</a>
+        <a href="billing.html" class="active">Billing</a>
+        <a href="payments.html">Payments</a>
+        <a href="subscriptions.html">Subscriptions</a>
+      </nav>
+      <button id="logout-button" class="secondary-button">Logout</button>
+    </aside>
+    <main class="content-shell">
+      <header><h1>Patient Billing</h1></header>
+      <section class="card">
+        <h2>Create Visit</h2>
+        <form id="visit-form" class="grid-form">
+          <label>Patient<select id="visit_patient" required></select></label>
+          <label>Diagnosis<input type="text" id="visit_diagnosis" required></label>
+          <label>Treatment<input type="text" id="visit_treatment" required></label>
+          <label>Billing Amount<input type="number" id="visit_amount" step="0.01" min="0" required></label>
+          <button type="button" id="add-usage-button">Add Drug Usage</button>
+          <div id="drug-usage-list"></div>
+          <button type="submit">Save Visit</button>
+        </form>
+      </section>
+      <section class="card">
+        <h2>Visits</h2>
+        <div id="visits-loading">Loading visits...</div>
+        <table id="visits-table" class="data-table hidden">
+          <thead><tr><th>Patient</th><th>Diagnosis</th><th>Treatment</th><th>Amount</th><th>Expected</th><th>Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
+
